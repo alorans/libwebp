@@ -1,0 +1,7 @@
+.{
+    .name = .libwebp,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.17.1",
+    .paths = .{ "build.zig", "build.zig.zon", "src", "sharpyuv", "COPYING", "PATENTS", "AUTHORS", "NEWS", "README.md" },
+    .fingerprint = 0xa2496aa7d44c252e,
+}
